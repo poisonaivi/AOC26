@@ -5,14 +5,14 @@ main();
 
 async function main() {
     var product = 1;
-    await loadAndSortIds('Day 1/ids.txt');
+    await loadAndSortIds("Day 1/ids.txt");
     console.log(modesToFind + " most frequent numbers:");
     for (let i = 0; i < modesToFind; i++) {
         product = product * findAndRemoveMode();
     }
     console.log("Their product is " + product + "\n");
     var product = 1;
-    await loadAndSortIds('Day 1/ids.txt');
+    await loadAndSortIds("Day 1/ids.txt");
     console.log(modesToFind + " rarest numbers:");
     for (let i = 0; i < modesToFind; i++) {
         product = product * findAndRemoveRarest();
@@ -21,7 +21,7 @@ async function main() {
 }
 
 async function loadAndSortIds(path) {
-    ids = (await require('node:fs/promises').readFile(path, 'utf8')).split("\n");
+    ids = (await require("node:fs/promises").readFile(path, "utf8")).split("\n");
     ids = ids.sort();
 }
 
