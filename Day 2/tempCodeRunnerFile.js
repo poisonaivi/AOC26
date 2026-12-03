@@ -1,1 +1,0 @@
-colorCt.reduce((x,y) => x+y, 0) * 6 - 5

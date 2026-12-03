@@ -53,6 +53,15 @@ this is a sorting problem
 roygbv ==> 123456
 sort ascending and count vals
 
-max dist = 6r+6v-1+6b-1+6g-1+6y-1+6o-1
+
+maximum distance = 
+  (# of red) * (6 spaces traveled per red)
++ (# of violet) * (6 spaces traveled per violet) - (1 space short when switching from red to violet)
++ (# of blue) * (6 spaces traveled per blue) - (1 space short when switching from violet to blue)
++ (# of green) * (6 spaces traveled per green) - (1 space short when switching from blue to green)
++ (# of yellow) * (6 spaces traveled per yellow) - (1 space short when switching from green to yellow)
++ (# of orange) * (6 spaces traveled per orange) - (1 space short when switching from yellow to orange)
+
+= 6r+6v-1+6b-1+6g-1+6y-1+6o-1
 
 =6(r+o+y+g+b+v)-5
