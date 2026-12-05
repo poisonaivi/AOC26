@@ -1,0 +1,1 @@
+f=require("node:fs"),d=f.readFileSync("c","utf8").split("\n");d=[d,[d.join("")]];d.forEach(c=>{s=0;c.forEach(c=>{l=c.length;a:for(i=1;i<l;i++){;p=0;b:for(j=0;j<l;j++){p=1;for(k=j+i;k<l;k+=i){t=c[j];if(t!="?"&&![t,"?"].includes(c[k])){p=0;break b;}}}if(p)break a;}s+=i;});console.log(s)});
